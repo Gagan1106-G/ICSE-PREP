@@ -1,0 +1,9 @@
+{
+  "name": "ICSE Class 10 Board Prep",
+  "short_name": "ICSE Prep",
+  "description": "100% source-grounded ICSE Class 10 board exam preparation across all 10 subjects including Kannada.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5"
+}
